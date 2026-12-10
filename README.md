@@ -79,15 +79,6 @@ The final analysis stage: defining and testing hypotheses, checking segment diff
 
 At **α = 0.05**, Welch's t-tests showed no statistically significant difference between male and female transaction values or between the 18–25 and 26–35 age bands. A chi-square test also did not establish a significant relationship between gender and category choice.
 
-## Master portfolio website
-
-This repository includes a responsive portfolio landing page:
-
-- [index.html](./index.html) — portfolio homepage
-- [styles.css](./styles.css) — responsive visual system
-
-Open `index.html` in a browser, or publish this repository using GitHub Pages.
-
 ## Technical skills demonstrated
 
 | Skill area | Technologies and techniques |
@@ -123,16 +114,7 @@ Open `index.html` in a browser, or publish this repository using GitHub Pages.
 
 ```text
 .
-├── index.html                             # Portfolio landing page
-├── styles.css                             # Responsive website styles
 ├── Apex_Planet_Final_Presentation.pptx    # Final refined presentation deck
 ├── hypothesis_testing_summary.md          # Statistical test design and conclusions
 └── README.md                              # Internship project homepage
 ```
-
-## Publish with GitHub Pages
-
-1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select `main` and `/ (root)`.
-4. Save. GitHub will publish `index.html` as the portfolio homepage.
